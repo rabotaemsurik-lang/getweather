@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+.weather-card {
+  width: 100%;
+  max-width: 800px;
+  border: 3px solid #000000;
+  padding: 20px 40px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.main-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-decoration: underline;
+}
+
+.row-green {
+  border: 2px solid #008000;
+  margin-bottom: 20px;
+  padding: 15px 30px;
+}
+
+.row-blue {
+  border: 2px solid #0000ff;
+  margin-bottom: 20px;
+  padding: 15px 30px;
+}
+
+.input-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.input-group label {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 65%;
+  padding: 10px;
+  font-size: 1.1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: #f5f5f5;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.input-group input:disabled {
+  background-color: #e9ecef;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.radio-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+}
+
+.radio-option input[type="radio"] {
+  transform: scale(1.3);
+  cursor: pointer;
+}
+
+.results-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.result-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.result-label {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.result-value {
+  width: 100%;
+  border: 2px solid #0000ff;
+  padding: 8px;
+  font-size: 1.1rem;
+  min-height: 40px;
+  background-color: #fff;
+}
+
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+  margin-top: 25px;
+}
+
+.btn-action {
+  padding: 8px 25px;
+  font-size: 1.1rem;
+  background-color: #efefef;
+  border: 1px solid #767676;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn-action:hover {
+  background-color: #e5e5e5;
+}
+
+.btn-action:active {
+  background-color: #cccccc;
+}

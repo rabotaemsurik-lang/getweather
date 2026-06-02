@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="src/index.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+    <h1 class="main-title">Weather map</h1>
+
+    <form id="weather-form">
+      <div class="input-group row-green">
+        <label for="city-name-input">City name</label>
+        <input type="text" id="city-name-input" placeholder="Enter city name...">
+      </div>
+
+      <div class="input-group row-green">
+        <label for="city-id-input">City ID</label>
+        <input type="text" id="city-id-input" value="703448" disabled>
+      </div>
+
+      <div class="radio-group row-blue">
+        <div class="radio-option">
+          <label for="toggle-name">City name</label>
+          <input type="radio" id="toggle-name" name="search-type" value="name" checked>
+        </div>
+        <div class="radio-option">
+          <label for="toggle-id">City ID</label>
+          <input type="radio" id="toggle-id" name="search-type" value="id">
+        </div>
+      </div>
+
+      <div class="results-container row-blue">
+        <div class="result-box">
+          <span class="result-label">Temprature</span>
+          <div class="result-value" id="temp-display">—</div>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Wind speed</span>
+          <div class="result-value" id="wind-display">—</div>
+        </div>
+        <div class="result-box">
+          <span class="result-label">Humidity</span>
+          <div class="result-value" id="humidity-display">—</div>
+        </div>
+      </div>
+
+      <div class="buttons-container">
+        <button type="submit" class="btn-action">Weather</button>
+        <button type="button" id="btn-cancel" class="btn-action">Cancel</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
